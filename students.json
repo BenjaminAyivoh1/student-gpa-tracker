@@ -1,0 +1,79 @@
+[
+    {
+        "name": "Charlene Vix",
+        "courses": {
+            "PSYC 101": 56,
+            "PSYC 105": 80
+        }
+    },
+    {
+        "name": "Gerald Synth",
+        "courses": {
+            "MATH121": 56,
+            "MATH122": 74,
+            "MATH126": 85
+        }
+    },
+    {
+        "name": "Nick Synth",
+        "courses": {
+            "MATH126": 75,
+            "INFS112": 75,
+            "PSYC 101": 69
+        }
+    },
+    {
+        "name": "Abena Kissiwaa",
+        "courses": {
+            "ENGL101": 36,
+            "MATH225": 35
+        }
+    },
+    {
+        "name": "Kelvin Ade",
+        "courses": {
+            "INFS112": 25,
+            "ECON101": 36
+        }
+    },
+    {
+        "name": "Mensah Paula",
+        "courses": {
+            "GEOG203": 56
+        }
+    },
+    {
+        "name": "Janet Nyarkoh",
+        "courses": {
+            "SENG101": 36,
+            "SENG106": 58
+        }
+    },
+    {
+        "name": "Hansen Erick",
+        "courses": {
+            "STAT101": 73,
+            "STAT103": 36,
+            "MATH121": 60,
+            "MATH122": 85,
+            "MATH123": 72,
+            "MATH126": 68
+        }
+    },
+    {
+        "name": "Ama Serwaa",
+        "courses": {
+            "DCIT201": 89,
+            "MATH223": 92,
+            "STAT202": 87
+        }
+    },
+    {
+        "name": "Noel Campbell",
+        "courses": {
+            "MATH121": 75,
+            "MATH122": 74,
+            "MATH123": 96
+        }
+    }
+]
